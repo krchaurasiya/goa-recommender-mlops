@@ -1,0 +1,11 @@
+base:
+  project: goa-recommender-mlops
+  random_state: 42
+
+data:
+  raw_dataset_csv: data/raw/dataset.csv
+  processed_dataset_csv: data/processed/data.csv
+
+model:
+  model_path: models/model.pkl
+  algorithm: cosine_similarity

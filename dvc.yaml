@@ -1,0 +1,16 @@
+stages:
+  preprocess:
+    cmd: python src/data_preprocessing.py
+    deps:
+      - data/raw/dataset.csv
+      - src/data_preprocessing.py
+    outs:
+      - data/processed/data.csv
+
+  train:
+    cmd: python src/train.py
+    deps:
+      - data/processed/data.csv
+      - src/train.py
+    outs:
+      - models/model.pkl
